@@ -1,0 +1,14 @@
+Nombres: 
+Apellidos: 
+Edad:  anios
+Estatura: 
+Telefono: 
+Genero: 
+
+Nombres: josias
+Apellidos: Martinez
+Edad: 20 anios
+Estatura: 1.80
+Telefono: 9615019403
+Genero: Hombre
+
